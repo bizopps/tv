@@ -1,0 +1,148 @@
+{
+  "site": [
+    {
+      "id": "ca031b08-563b-4783-a905-62ee0bd96dc9",
+      "key": "ca031b08-563b-4783-a905-62ee0bd96dc9",
+      "name": "香蕉资源",
+      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/at/xml/",
+      "playUrl": null,
+      "search": 1,
+      "group": "默认",
+      "type": 1,
+      "ext": "",
+      "categories": "电视,影视",
+      "isActive": true
+    },
+    {
+      "id": "99cb15e4-7395-40e4-930e-94cb4224ce48",
+      "key": "99cb15e4-7395-40e4-930e-94cb4224ce48",
+      "name": "桃花视频",
+      "api": "https://thzy1.me/api.php/provide/vod/?ac=list",
+      "playUrl": null,
+      "search": 1,
+      "group": "默认",
+      "type": 1,
+      "ext": "",
+      "categories": "电视,影视",
+      "isActive": true
+    },
+    {
+      "id": "e027ac6b-b18c-470c-b2b1-0a656731e4b7",
+      "key": "3a5b8749-493f-440f-a495-f763b2fde8bd",
+      "name": "猫眼资源",
+      "api": "https://api.maoyanapi.top/api.php/provide/vod",
+      "playUrl": "",
+      "search": true,
+      "group": "tvbox",
+      "type": 1,
+      "ext": "",
+      "categories": "电视,影视",
+      "isActive": true
+    }
+  ],
+  "analyze": [
+    {
+      "id": "108eabac-82ee-4cbc-b6e4-f3f191962303",
+      "key": "108eabac-82ee-4cbc-b6e4-f3f191962303",
+      "name": "4K",
+      "url": "https://jx.4kdv.com/?url=",
+      "type": 1,
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "2ac4ff17-05c4-4df2-94df-5227967c1474",
+      "key": "2ac4ff17-05c4-4df2-94df-5227967c1474",
+      "name": "8090",
+      "url": "https://www.8090g.cn/?url=",
+      "type": 1,
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "0bd1d9f8-a6d8-4ba7-8f77-3429c265ec76",
+      "key": "0bd1d9f8-a6d8-4ba7-8f77-3429c265ec76",
+      "name": "180",
+      "url": "https://jx.000180.top/jx/?url=",
+      "type": 1,
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "8d453418-20f1-4033-bc95-f824e7079949",
+      "key": "8d453418-20f1-4033-bc95-f824e7079949",
+      "name": "无名",
+      "url": "https://www.administratorw.com/video.php?url=",
+      "type": 1,
+      "headers": "",
+      "isActive": true
+    }
+  ],
+  "drive": [
+    {
+      "id": "0893404b-aca2-44ac-9a95-2b08263521ad",
+      "key": "0893404b-aca2-44ac-9a95-2b08263521ad",
+      "name": "🙋丫仙女",
+      "server": "http://alist.xiaoya.pro/",
+      "startPage": "",
+      "headers": "{}",
+      "params": "{}",
+      "search": false,
+      "showAll": false,
+      "isActive": true
+    }
+  ]
+  "iptv": [
+    {
+      "id": "6f35a125-8643-4cf3-9b1f-5d914012de82",
+      "key": "6f35a125-8643-4cf3-9b1f-5d914012de82",
+      "name": "Migu",
+      "url": "https://raw.githubusercontent.com/bizopps/tv/refs/heads/main/migu.m3u",
+      "type": "remote",
+      "epg": "",
+      "logo": "",
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "1de18a06-9104-4431-8872-39c30a5022cd",
+      "key": "1de18a06-9104-4431-8872-39c30a5022cd",
+      "name": "Gray",
+      "url": "https://tgbot-sub.sharewithyou.dpdns.org/sub?token=sub_941c0e75b5ecd45d55c0298b",
+      "type": "remote",
+      "epg": "",
+      "logo": "",
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "f9d9ae06-5a94-4867-8ed7-194483fc0f64",
+      "key": "f9d9ae06-5a94-4867-8ed7-194483fc0f64",
+      "name": "Gather",
+      "url": "https://iptv.yang-1989.xyz/playlist.m3u",
+      "type": "remote",
+      "epg": "",
+      "logo": "",
+      "headers": "",
+      "isActive": true
+    },
+    {
+      "id": "8ac612cd-36c0-4e01-8c58-7027a3ae2b51",
+      "key": "abd3903b-aa14-42e1-97f3-852cb6d29fc0",
+      "name": "a",
+      "api": "https://raw.githubusercontent.com/bizopps/tv/refs/heads/main/a.m3u",
+      "type": 1,
+      "isActive": true
+    }
+  ],
+  "channel": [
+    {
+      "id": "c6fbddad-a444-4e61-a253-8bc2726d6f58",
+      "name": "BRTV 北京卫视 [Not 24/7]",
+      "api": "http://ivi.bupt.edu.cn/hls/btv1.m3u8",
+      "logo": "https://i.imgur.com/vsktAez.png",
+      "playback": "",
+      "group": "General"
+    }
+  ]
+}
