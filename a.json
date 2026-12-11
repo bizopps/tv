@@ -9,8 +9,6 @@
 ],
 
 "sites":[
-{"key":"玉兔资源", "name":"玉兔资源", "api":"https://apiyutu.com/api.php/provide/vod/", "type":1},
-
  	{
 		"key": "花都",
 		"name": "花都",
@@ -19,17 +17,29 @@
 		"api": "https://raw.githubusercontent.com/bizopps/tv/refs/heads/main/花都.py",
 		"ext": ""
 	},
-   {
-      "key": "香蕉资源",
-      "name": "香蕉资源",
-      "api": "https://www.xiangjiaozyw.com/api.php/provide/vod/at/xml/",
-      "type": 0
+	{
+      "key": "玉兔资源",
+      "name": "玉兔资源",
+      "api": "https://apiyutu.com/api.php/provide/vod/",
+      "type": 1
     },
 	{
-      "key": "杏吧资源",
-      "name": "杏吧资源",
-      "api": "https://xingba222.com/api.php/provide/vod/at/xml",
-      "type": 0
+      "key": "桃花视频",
+      "name": "桃花视频",
+      "api": "https://thzy1.me/api.php/provide/vod/?ac=list",
+      "type": 1
+    },
+	{
+      "key": "奶香香资源",
+      "name": "奶香香资源",
+      "api": "https://naixxzy.com/api.php/provide/vod/?ac=list",
+      "type": 1
+    },
+	{
+      "key": "老色b资源",
+      "name": "老色b资源",
+      "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
+      "type": 1
     },
     {
       "key": "91麻豆",
@@ -46,7 +56,7 @@
     {
       "key": "番号资源",
       "name": "番号资源",
-      "api": "http://fhapi9.com/api.php/provide/vod/",
+      "api": "http://fhapi9.com/api.php/provide/vod/at/json/?ac=list",
       "type": 1
 	}
 ]
