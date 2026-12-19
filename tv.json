@@ -16,6 +16,11 @@
 		"url": "https://tv.garysclub.us.ci/share/playlist.m3u?key=0OsuZLcb0DD8uxKg924Ggw",
 		"type": 3
 	},
+	{
+		"name": "Cathy TV",
+		"url": "http://events.waastudios.dpdns.org:8877/sub/6I9ggdqLyZ3BwnzjTG3xsAxCWk7BHJrd/playlist.m3u",
+		"type": 3
+	},
     {
 		"name": "Gather",
 		"url": "https://iptv.yang-1989.xyz/playlist.m3u",
